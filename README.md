@@ -1,11 +1,17 @@
 # Spatially Resolved Epithelial–Immune Heterogeneity Identifies an Endometriosis Subtype with Molecular Features of Endometriosis-Associated Ovarian Cancer 
 
-V. Iacobelli#, L. Mastrantoni#, S. Alivernini, G. Scaglione, A. Agostini, G. Mantini, A. Piermattei, F. Persiani, F. Camarda, R. Trozzi, 
-F. Sillano, M.A. D’Agostino, G. Schett, C. Carbone, G. Scambia, A. Fagotti, C. Nero\*.
+Iacobelli, V. #, Mastrantoni #, L., Alivernini, S. et al. Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer. *npj Precis. Onc.* (2026). https://doi.org/10.1038/s41698-026-01829-9
 
-\# Equal contribution. \* Corresponding author.
+\# Equal contribution.
 
-Preprint: https://doi.org/10.21203/rs.3.rs-10497180/v1
+## Study overview
+
+Clear cell and endometrioid ovarian carcinomas may arise from endometriosis, and
+some endometriosis lesions show a cancer-like PD-L1 expression pattern. We used
+GeoMx spatial transcriptomics to profile epithelial cells (PanCK), T cells (CD3)
+and macrophages (CD68) in samples from 14 patients with simple endometriosis (SE),
+endometriosis with cancer-like PD-L1 expression (ECLE), atypical endometriosis
+(AE), endometrioid carcinoma (EC) or clear cell carcinoma (CCC).
 
 
 ## Contents
@@ -67,3 +73,12 @@ Notebooks 01-05 build the objects used by the others. Results are written to
 ## License
 
 Code released under the MIT License (see `LICENSE`).
+
+## Connected papers
+
+If you found this work interesting, you may also like:
+
+1. Mastrantoni, L., Camarda, F., Parrillo, C. et al. Gene actionability according to the ESMO Scale for Clinical Actionability of molecular Targets (ESCAT) in No Specific Molecular Profile (NSMP) endometrial cancer. *ESMO Open* **10**, 105755 (2025). https://doi.org/10.1016/j.esmoop.2025.105755
+2. Trozzi, R., Salvi, M., Karimi, M. et al. Deciphering brain metastasis in epithelial ovarian cancer: multimodal analysis and potential biomarkers. *npj Precis. Onc.* **10**, 83 (2026). https://doi.org/10.1038/s41698-025-01206-y
+3. Camarda, F., Mastrantoni, L., Parrillo, C. et al. Actionable mutations in early-stage ovarian cancer according to the ESMO Scale for Clinical Actionability of molecular Targets (ESCAT): a descriptive analysis on a large prospective cohort. *ESMO Open* **10**, 104090 (2025). https://doi.org/10.1016/j.esmoop.2024.104090
+4. Nero, C., Trozzi, R., Persiani, F. et al. *POLE* mutations in endometrial carcinoma: Clinical and genomic landscape from a large prospective single-center cohort. *Cancer* **131**, e35731 (2025). https://doi.org/10.1002/cncr.35731
