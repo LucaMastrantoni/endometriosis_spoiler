@@ -1,6 +1,6 @@
 # Spatially Resolved Epithelial–Immune Heterogeneity Identifies an Endometriosis Subtype with Molecular Features of Endometriosis-Associated Ovarian Cancer 
 
-Iacobelli, V. #, Mastrantoni L. #, Alivernini, S. et al. Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer. *npj Precis. Onc.* (2026). https://doi.org/10.1038/s41698-026-01829-9
+Iacobelli, V. #, Mastrantoni, L. #, Alivernini, S. et al. Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer. *npj Precis. Onc.* (2026). https://doi.org/10.1038/s41698-026-01829-9
 
 \# Equal contribution.
 
