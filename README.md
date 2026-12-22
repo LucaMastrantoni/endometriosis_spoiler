@@ -24,9 +24,16 @@ DATA_INPUT/         sample annotation, patient covariates, immunohistochemistry,
 
 ## Data
 
-The raw GeoMx files are on GEO (GSE316381). Download the DCC files into
-`DATA_INPUT/dccs/` and the PKC file (zip) into `DATA_INPUT/pkcs/`. All other
-inputs are in `DATA_INPUT/`.
+The raw GeoMx files of the 165 AOIs retained after quality control are on GEO
+(GSE316381). Before running the notebooks, prepare them as follows:
+1. **DCC files:** unzip the `.dcc.gz` files, remove the `GSM..._` prefix from the
+   file names and put them into `DATA_INPUT/dccs/`
+   (e.g. `GSM9451183_DSP-1001660013638-C-A02.dcc.gz` becomes
+   `DSP-1001660013638-C-A02.dcc`).
+2. **PKC file:** remove the `GSE316381_` prefix, compress the file as `.zip` and put
+   it into `DATA_INPUT/pkcs/` (e.g. `Hs_R_NGS_WTA_v1.0.pkc` inside
+   `Hs_R_NGS_WTA_v1.0.zip`).
+All other inputs are in `DATA_INPUT/`.
 
 ## Running
 
