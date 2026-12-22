@@ -33,6 +33,7 @@ The raw GeoMx files of the 165 AOIs retained after quality control are on GEO
 2. **PKC file:** remove the `GSE316381_` prefix, compress the file as `.zip` and put
    it into `DATA_INPUT/pkcs/` (e.g. `Hs_R_NGS_WTA_v1.0.pkc` inside
    `Hs_R_NGS_WTA_v1.0.zip`).
+   
 All other inputs are in `DATA_INPUT/`.
 
 ## Running
