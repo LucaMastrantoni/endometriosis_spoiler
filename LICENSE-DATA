@@ -1,0 +1,17 @@
+Data License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+The following files in this repository are NOT covered by the MIT License in
+`LICENSE`. They are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
+
+  - DATA_INPUT/annotation/         (sample annotation)
+  - DATA_INPUT/clinical/           (patient covariates)
+  - DATA_INPUT/IHC/                (immunohistochemistry)
+  - DATA_INPUT/opal/               (multiplex immunofluorescence counts)
+
+Not covered by this license:
+
+  - DATA_INPUT/reference/CD68_matrix_profileMatrix.csv is derived from the
+    myeloid single-cell data of Tan et al. (endo-2022_myeloid) and remains
+    subject to the terms of that original dataset.
+  - The raw GeoMx files on GEO (GSE316381) are distributed under GEO's terms.

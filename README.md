@@ -80,7 +80,9 @@ Notebooks 01-05 build the objects used by the others. Results are written to
 
 ## License
 
-Code released under the MIT License (see `LICENSE`).
+- **Code** (`Functions_GitHub/` and everything not listed below): [MIT License](LICENSE).
+- **Data** (`DATA_INPUT/annotation/`, `clinical/`, `IHC/`, `opal/`): [CC BY-NC 4.0](LICENSE-DATA), free for non-commercial use with citation of the original publication.
+- `DATA_INPUT/reference/` is derived from Tan et al. and keeps the terms of that dataset.
 
 ## Connected papers
 
